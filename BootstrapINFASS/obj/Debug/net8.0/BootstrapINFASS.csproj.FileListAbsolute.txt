@@ -24,9 +24,11 @@ D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\staticweba
 D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\staticwebassets.development.json
 D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\staticwebassets.build.endpoints.json
 D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\swae.build.ex.cache
-D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\BootstrapINFASS.dll
 D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\refint\BootstrapINFASS.dll
 D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\BootstrapINFASS.pdb
 D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\BootstrapINFASS.genruntimeconfig.cache
 D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\ref\BootstrapINFASS.dll
+D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\bin\Debug\net8.0\dotnet-tools.json
+D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\BootstrapINFASS.sourcelink.json
+D:\Educational\repos\BootstrapINFASS\BootstrapINFASS\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

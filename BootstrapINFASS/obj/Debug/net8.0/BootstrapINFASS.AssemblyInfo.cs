@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BootstrapINFASS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+11a206479b5fd4b840e1f1f8702943083e189060")]
 [assembly: System.Reflection.AssemblyProductAttribute("BootstrapINFASS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BootstrapINFASS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

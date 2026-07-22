@@ -13,6 +13,8 @@ namespace BootstrapINFASS.Controllers
             _logger = logger;
         }
 
+        //[HttpGet]
+        //[Route("/Home")]
         public IActionResult Index()
         {
             return View();

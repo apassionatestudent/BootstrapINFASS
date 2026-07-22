@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# NuGet
+packages/
+*.nupkg
+
+# Publish
+PublishProfiles/
+*.pubxml
+*.pubxml.user
+
+# Rider/VS Code (if you ever open it there)
+.idea/
+.vscode/
